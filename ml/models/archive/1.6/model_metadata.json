@@ -1,0 +1,72 @@
+{
+  "model_version": "1.6",
+  "trained_at": "2026-12-03T00:12:31Z",
+  "algorithm": "TF-IDF (word 1-2 grams + char 2-4 grams) + LogisticRegression",
+  "parameters": {
+    "char_features": true,
+    "stop_words": null,
+    "min_df": 1,
+    "C": 50.0
+  },
+  "logistic_regression": {
+    "C": 50.0,
+    "solver": "lbfgs",
+    "max_iter": 3000,
+    "class_weight": "balanced"
+  },
+  "random_seed": 42,
+  "intents": [
+    "academic_calendar",
+    "accommodation",
+    "admissions",
+    "department_contacts",
+    "examinations",
+    "general",
+    "library_services",
+    "out_of_scope",
+    "registration",
+    "student_support",
+    "tuition_fees"
+  ],
+  "tuned_threshold": 0.76,
+  "threshold_reason": "lowest threshold with accepted accuracy >= 0.95 and coverage >= 0.50 on validation data",
+  "dataset": {
+    "source": "csv",
+    "rows_loaded": 3232,
+    "rows_used": 2631,
+    "distinct_questions": 2427,
+    "intent_count": 11,
+    "train_rows": 2107,
+    "test_rows": 524,
+    "exact_duplicates_dropped": 0,
+    "template_variants_dropped": 601,
+    "rows_per_intent": {
+      "academic_calendar": 176,
+      "accommodation": 185,
+      "admissions": 225,
+      "department_contacts": 238,
+      "examinations": 203,
+      "general": 401,
+      "library_services": 169,
+      "out_of_scope": 301,
+      "registration": 211,
+      "student_support": 295,
+      "tuition_fees": 227
+    },
+    "sources": {
+      "synthetic_manual_v3": 795,
+      "synthetic_manual_v2": 734,
+      "user_dataset": 399,
+      "synthetic_manual_v4": 389,
+      "synthetic_manual": 314
+    },
+    "warnings": [],
+    "fingerprint_sha256": "d416b8f8f6e327b142bfbe7b34183a480cad77de4369016e042f8189d3f6c347"
+  },
+  "libraries": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  },
+  "notes": ""
+}

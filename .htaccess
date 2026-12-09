@@ -1,0 +1,13 @@
+# UniAssist root hardening (Apache). Safe to keep on XAMPP; ignored by other servers.
+Options -Indexes
+<IfModule mod_authz_core.c>
+    <FilesMatch "(^\.|\.(sql|md|py|log|ini|bak|sh|lock|json|yml|yaml|env)$)">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "(^\.|\.(sql|md|py|log|ini|bak|sh|lock|json|yml|yaml|env)$)">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>

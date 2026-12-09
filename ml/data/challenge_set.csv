@@ -1,0 +1,65 @@
+text,intent
+whats the process for signing up for modules this term,registration
+registered already but cant see my classes on the system,registration
+i am late to enrol is it still possible,registration
+which papers must i hand in when enrolling,registration
+pay school fees where,tuition_fees
+do i have to settle fees in one go,tuition_fees
+what is the yearly charge for studying,tuition_fees
+cash deposit or bank transfer for the fees,tuition_fees
+how can i get into this university,admissions
+do you take students with a certificate from abroad,admissions
+did they approve my application yet,admissions
+whats the cut off for applying,admissions
+when does the school year kick off,academic_calendar
+when are lectures over for the year,academic_calendar
+is monday a holiday,academic_calendar
+how many weeks is the break,academic_calendar
+looking for a bed space in the hostel,accommodation
+who decides which hostel i get,accommodation
+what is the quiet time in residence,accommodation
+can i rent a room outside campus,accommodation
+when is my paper for communication skills,examinations
+what happens if i am absent for a test,examinations
+my marks are not out yet,examinations
+can i write a make up exam,examinations
+how late does the library stay open,library_services
+can i keep a textbook for a month,library_services
+where do i look for online articles,library_services
+i returned the book late is there a charge,library_services
+who can i talk to i feel very low,student_support
+is there help for students who are struggling financially,student_support
+where do i report harassment,student_support
+i need extra help to pass my courses,student_support
+phone number for the bursar,department_contacts
+how do i email my faculty office,department_contacts
+who do i see about transcripts,department_contacts
+where do i find student affairs,department_contacts
+hello there,general
+thanks a lot,general
+what do you do,general
+please help me,general
+whats the timeline for enrolling this term,registration
+my course list is empty after registering,registration
+how much do first years pay for the year,tuition_fees
+i sent the money but the school says nothing came,tuition_fees
+do you take students with a certificate not a degree,admissions
+how do i find out whether i got in,admissions
+how long is the break at the end of the year,academic_calendar
+what day do we write the first paper,academic_calendar
+i need a bed space on campus,accommodation
+the hostel tap is leaking who fixes it,accommodation
+what is the policy if i cant sit a paper,examinations
+where do i collect my result slip,examinations
+can visitors use the library,library_services
+how do i extend the loan period on a textbook,library_services
+i am overwhelmed and cant sleep before exams,student_support
+where do i apply for funding for my studies,student_support
+what number do i call for the finance office,department_contacts
+where do i find the registrar,department_contacts
+cheers for the info,general
+sorry that is not what i needed,general
+how do i make jollof rice,out_of_scope
+who is going to win the election,out_of_scope
+what is the exchange rate of the dollar,out_of_scope
+write a speech for my sisters wedding,out_of_scope

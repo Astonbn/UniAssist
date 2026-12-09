@@ -1,0 +1,315 @@
+text,intent
+i want to enrol for this semester what do i do,registration
+how do students enrol for classes,registration
+steps to sign up for my courses,registration
+i need help registering,registration
+is there an online portal for course registration,registration
+what do i need to bring to register,registration
+registrashun is closed what now,registration
+am i officially registered yet,registration
+how do i see if my registration went through,registration
+i forgot to register for one of my modules,registration
+can i add another course after i registered,registration
+how can i swap a subject after registration,registration
+my name is not on the class list i registered,registration
+i want to register late,registration
+what is the last day to register,registration
+how long is the registration window,registration
+do first year students register differently,registration
+can someone register for me if i am away,registration
+what forms are needed to register,registration
+registration slip where do i print it,registration
+i cant register the portal gives an error,registration
+how to enroll in a programme after admission,registration
+do i need to pay before i can register,registration
+what if i registered for the wrong course,registration
+proof that i am registered for a letter,registration
+how do i drop a module i registered for,registration
+where do i go to register in person,registration
+registering for the new academic year,registration
+how much is the school fee for this year,tuition_fees
+what do i owe the university,tuition_fees
+fees how much,tuition_fees
+tell me about paying school fees,tuition_fees
+can i pay in parts,tuition_fees
+is there a payment plan for tuition,tuition_fees
+can i pay using mobile money,tuition_fees
+i paid but my balance has not changed,tuition_fees
+where do i find my fee statement,tuition_fees
+i paid twice how do i get my money back,tuition_fees
+what happens if i cannot pay on time,tuition_fees
+does the university accept bank deposits,tuition_fees
+what is the cost of studying here per year,tuition_fees
+where is the fee structure for my programme,tuition_fees
+how do i clear my fees,tuition_fees
+is there a fee waiver or bursary for tuition,tuition_fees
+i need a receipt for the money i paid,tuition_fees
+can i pay school fees online,tuition_fees
+do you charge a penalty for late payment,tuition_fees
+how to check my fee balance,tuition_fees
+payment proof submit where,tuition_fees
+how much for international students per semester,tuition_fees
+tution fees amount,tuition_fees
+my sponsor wants to pay my fees how,tuition_fees
+how do i get admitted to the university,admissions
+what grades do i need to get in,admissions
+is there an age limit for applying,admissions
+i want to study here what should i do first,admissions
+requirements for a masters programme,admissions
+can i apply with a diploma,admissions
+admission for postgraduate studies,admissions
+when will the admission results come out,admissions
+how do i know if my application was successful,admissions
+where do i submit my application form,admissions
+how do i pay the application fee,admissions
+can i apply for two programmes at once,admissions
+i got an offer how do i accept it,admissions
+how do i get my offer letter,admissions
+what documents do i attach to my application,admissions
+are mature students accepted,admissions
+can foreign students apply here,admissions
+how do i transfer from another university,admissions
+requirments for entry into the university,admissions
+what are the points required for engineering,admissions
+how do i change my course choice after applying,admissions
+is the application form free,admissions
+how many months before the semester should i apply,admissions
+what time of year do new students start,academic_calendar
+when do classes begin,academic_calendar
+what is the date of the first lecture,academic_calendar
+when are we closing for the holidays,academic_calendar
+when do we go back to school,academic_calendar
+how long is the semester break,academic_calendar
+when is the next semester starting,academic_calendar
+what date do exams start,academic_calendar
+when is the last day of lectures,academic_calendar
+dates for the new academic year,academic_calendar
+show me the year planner,academic_calendar
+is there a public holiday this month,academic_calendar
+when does the term end,academic_calendar
+what is the closing date for the semester,academic_calendar
+when do we reopen after the break,academic_calendar
+when are the university holidays,academic_calendar
+what are the key dates this semester,academic_calendar
+when is the deadline for dropping courses,academic_calendar
+what day is graduation,academic_calendar
+what is the schedule for the year,academic_calendar
+when does the recess start,academic_calendar
+how many weeks until the exams,academic_calendar
+when is the orientation week,academic_calendar
+how do i apply for a room in the hostel,accommodation
+i need a place to stay on campus,accommodation
+are there any rooms left in the residence,accommodation
+how much is the rent for the hostel,accommodation
+can i live off campus,accommodation
+what is the curfew in the hostel,accommodation
+can visitors come to my room,accommodation
+my room has a leaking tap who do i tell,accommodation
+i want to change rooms,accommodation
+when will i know my room allocation,accommodation
+who will be my roommate,accommodation
+how do i cancel my hostel booking,accommodation
+what do i need to move into the dorm,accommodation
+is there housing for postgraduate students,accommodation
+looking for private accomodation near campus,accommodation
+do hostels have wifi and a kitchen,accommodation
+deposit for the hostel how much,accommodation
+am i allowed to cook in my room,accommodation
+are the residences safe,accommodation
+when do the dorms open,accommodation
+can married students stay in the hostel,accommodation
+what time is the exam,examinations
+when is my first paper,examinations
+where do i write my exam,examinations
+what can i take into the exam room,examinations
+my exam clashes with another one,examinations
+i missed my exam because i was sick,examinations
+how do i apply for a supplementary,examinations
+when will i see my marks,examinations
+my grade is not showing on the portal,examinations
+i want my script remarked,examinations
+what is the pass mark,examinations
+how do i register for the final exams,examinations
+can i write the exam if i owe fees,examinations
+where can i find my exam card,examinations
+what are the rules about cheating in exams,examinations
+what happens if i fail a course,examinations
+how do i appeal my results,examinations
+exam timetable please,examinations
+i need to resit a module,examinations
+my results are missing,examinations
+what is the exam attendance requirement,examinations
+can i use a calculator in the exam,examinations
+how do i defer my exam,examinations
+what time does the library open on saturday,library_services
+how do i get a library card,library_services
+can i borrow more than five books,library_services
+i lost a library book what now,library_services
+how do i extend my book loan,library_services
+is the library open on sundays,library_services
+where can i read journals online,library_services
+how to search the catalogue for a textbook,library_services
+can i use library databases from home,library_services
+are there computers in the library,library_services
+do i have to pay a fine for an overdue book,library_services
+where can i print in the library,library_services
+is there a quiet study room,library_services
+can i book a study room,library_services
+i need help finding sources for my research,library_services
+what is the library closing time during exams,library_services
+how do i return books,library_services
+where is the library,library_services
+who can i speak to about my mental health,student_support
+i feel stressed and overwhelmed with studies,student_support
+how do i find a tutor,student_support
+i am struggling with my courses where can i get help,student_support
+is there a clinic on campus,student_support
+i have a disability what support is there,student_support
+who handles student welfare,student_support
+i cant afford food this week,student_support
+i want to report bullying,student_support
+how do i make a complaint about a lecturer,student_support
+where can i get counselling,student_support
+how do i join a student club,student_support
+i need an academic advisor,student_support
+how do i apply for a scholarship,student_support
+there is a safety problem on campus who do i tell,student_support
+career advice for final year students,student_support
+what is the student union,student_support
+i am homesick and cant focus,student_support
+what is the phone number of the finance office,department_contacts
+email address for the registrar,department_contacts
+where is the admissions office,department_contacts
+who do i call about my accommodation,department_contacts
+contact details for ict,department_contacts
+how can i reach the dean of my faculty,department_contacts
+what are the office hours of student affairs,department_contacts
+give me the numbers of all departments,department_contacts
+who do i email about my transcript,department_contacts
+where is the registry located,department_contacts
+how do i contact the library staff,department_contacts
+telephone for the examinations office,department_contacts
+which office do i go to for fee problems,department_contacts
+i need the contact of the head of department,department_contacts
+how do i reach the university by phone,department_contacts
+whats the email for admissions,department_contacts
+where can i find the faculty offices,department_contacts
+who is in charge of student housing,department_contacts
+list of university contact details,department_contacts
+hey there,general
+good day,general
+hi i need some help,general
+hello can you assist me,general
+thanks for your help,general
+thank you so much,general
+ok thanks bye,general
+goodbye,general
+what can you do,general
+what is this chatbot,general
+who are you,general
+are you a real person,general
+i am new here where do i start,general
+show me what you can help with,general
+i dont know what to ask,general
+can you tell me about the services,general
+take me back to the menu,general
+start over please,general
+help,general
+are you there,general
+i would like some assistance,general
+good evening how are you,general
+what topics do you cover,general
+what is the process of enrolling as a new student,registration
+i missed the registration date what are my options,registration
+where do i collect my student id after registering,registration
+do continuing students have to register every semester,registration
+how do i verify that my courses are saved,registration
+can i register part time,registration
+how do i register for a short course,registration
+what is the fee for registering late,tuition_fees
+how do i pay at the bank for my tuition,tuition_fees
+is my fee balance cleared for this semester,tuition_fees
+where do i submit the bank slip,tuition_fees
+can i get a refund if i withdraw,tuition_fees
+how can i find out what my programme costs,tuition_fees
+can i apply to study part time,admissions
+what are the subjects needed for nursing,admissions
+how do i apply as an international applicant,admissions
+what is the closing date for applications this year,admissions
+do you offer degrees for working adults,admissions
+how do i check if i was selected,admissions
+what is the first day of the new semester,academic_calendar
+how many days is the mid semester break,academic_calendar
+what is the date for end of year exams,academic_calendar
+when does the second semester start,academic_calendar
+when do offices close for christmas,academic_calendar
+when is the next open day,academic_calendar
+is there a room available for first years,accommodation
+how are hostel rooms shared out,accommodation
+can i keep my room over the holidays,accommodation
+what is the price of a single room,accommodation
+who do i talk to about a noisy neighbour in the hostel,accommodation
+can i bring a fridge to my room,accommodation
+what must i do before writing the exam,examinations
+when do final marks come out,examinations
+how are exam venues announced,examinations
+how many attempts do i have to pass a module,examinations
+what do i do if i have two exams at the same time,examinations
+can i get an extra exam sitting,examinations
+what is not allowed during exams,examinations
+how do i see my seat number for the exam,examinations
+how do i question a mark i think is wrong,examinations
+how do i search for a book by title,library_services
+can i keep a book for the whole semester,library_services
+where do i find past exam papers,library_services
+how many books am i allowed to take home,library_services
+how do i get access to online databases off campus,library_services
+what time does the library close on weekdays,library_services
+are there group study rooms,library_services
+i am having a hard time coping with university,student_support
+who can i talk to about problems at home,student_support
+how do i get help if i have a learning difficulty,student_support
+where do i go if i am being harassed,student_support
+is there someone who helps with study techniques,student_support
+how can i get an emergency loan,student_support
+how can i get medical help on campus,student_support
+is there a place that helps with cvs and job applications,student_support
+where can i report a lecturer,student_support
+how do i find a mentor,student_support
+who can help me if i am being discriminated against,student_support
+how can i reach the finance department,department_contacts
+where is the ict office,department_contacts
+what is the email of the registrar,department_contacts
+how can i contact student services by phone,department_contacts
+what is the best way to reach the examinations office,department_contacts
+where is the dean of students office,department_contacts
+how do i email the accommodation office,department_contacts
+number for the library desk,department_contacts
+who do i contact in the academic office,department_contacts
+how do i get hold of the admissions team,department_contacts
+hello i need help,general
+hi,general
+thank you,general
+see you later,general
+okay great thanks,general
+what are you able to help me with,general
+can you guide me,general
+good morning i have a question,general
+what services are available,general
+who built you,general
+tell me what you do,general
+i need information about the university,general
+can i get a bursary,student_support
+how do i get a scholarship for next year,student_support
+are there scholarships for undergraduate students,student_support
+i cant afford my fees is there any funding,student_support
+what financial aid does the university offer,student_support
+bursary application form,student_support
+where do i apply for a student loan,student_support
+how do i get sponsorship for my studies,student_support
+is there a hardship fund for students,student_support
+who do i talk to about funding my studies,student_support
+how to qualify for a bursary,student_support
+looking for financial help to continue studying,student_support
+do you offer scholarships to first year students,student_support
+what bursaries are available,student_support

@@ -1,0 +1,8 @@
+<?php
+/** Copy to config/local.php and edit. Never commit or share config/local.php. */
+// define('APP_ENV', 'production');
+// define('DB_USER', 'uniassist_app');
+// define('DB_PASS', 'a-strong-password');
+// define('ML_API_TOKEN', 'the-same-secret-as-UNIASSIST_ML_TOKEN');
+// define('MAIL_ENABLED', true);
+// define('MAIL_FROM', 'no-reply@your-university.ac.zm');

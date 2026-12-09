@@ -1,0 +1,15 @@
+{
+ "_note": "Case-insensitive patterns applied to the cleaned message (lowercase, no punctuation). Used by PHP and by ml/tests only when the model says 'general' or nothing matched. Order = priority.",
+ "order": [
+  "goodbye",
+  "not_resolved",
+  "bot_identity",
+  "thanks"
+ ],
+ "patterns": {
+  "goodbye": "\\b(bye|goodbye|see you|catch you later|talk (to you )?later|talk later|have a (nice|good) day|good night|i am leaving|that is all|that will be all|that is everything|no more questions|no further questions|nothing else|nothing more|i am done|im done|done for today|have to go|come back later|i have no more)\\b",
+  "not_resolved": "\\b(already|did not (help|work|solve|answer|understand)|didnt|does not work|doesnt work|not working|still (not|need|have|fails)|wrong|incorrect|not right|not correct|not helpful|useless|not what|different|dont understand|do not understand|dont get it|confused|what do you mean|explain|repeat|clarify|say (it|that) again|try again|you did not|not related|outdated|nothing is working|what else can i do|anything else i can try|what now|now what|sorry what|come again|i meant|followed (the|those) steps|did all that|done that|tried|please explain|you dont understand|that is not (the|what)|are you sure|huh|really)\\b",
+  "bot_identity": "\\b(who are you|who (built|made|created)|are you (a |an )?(robot|bot|human|real|ai|smart|happy|tired|single|free)|your name|what are you|what is your|how are you|how do you do|whats up|how is it going|how old|where do you live|do you (eat|sleep|have|like|get|speak)|i love you|marry|i hate you|shut up|you are (boring|stupid|funny|awesome|cool|smart|my friend|not helpful)|i like you|can i trust you|about yourself|what should i call you|dream|favourite|lonely|something nice|how does this (chatbot )?work|what is this chatbot|how do i use this|how were you made|are you ai|you are useless|how do you work)\\b",
+  "thanks": "\\b(thank|thanks|cheers|appreciate|helpful|good job|well done|great answer|good answer|that answers|perfect|all good|sounds good|no worries|no problem|ok|okay|alright|fine|cool|nice|got it|understood|i see|satisfied|i will (try|do|go))\\b"
+ }
+}

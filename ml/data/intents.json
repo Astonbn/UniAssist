@@ -1,0 +1,72 @@
+{
+  "_comment": "Approved intent taxonomy. Each intent maps to one existing UniAssist category. Keep in sync with the ml_intents table (see Admin > ML Intents).",
+  "intents": [
+    {
+      "intent": "registration",
+      "category": "Registration",
+      "description": "Registration procedure, documents, deadlines, confirmation, late registration"
+    },
+    {
+      "intent": "tuition_fees",
+      "category": "Tuition Fees",
+      "description": "Fee amounts, payment methods and procedure, receipts, balances, refunds"
+    },
+    {
+      "intent": "admissions",
+      "category": "Admission Requirements",
+      "description": "Entry requirements, applications, offers, application status"
+    },
+    {
+      "intent": "academic_calendar",
+      "category": "Academic Calendar",
+      "description": "Semester, term, break, holiday and key dates"
+    },
+    {
+      "intent": "accommodation",
+      "category": "Accommodation",
+      "description": "Hostel and residence applications, fees, allocation and rules"
+    },
+    {
+      "intent": "examinations",
+      "category": "Examination Information",
+      "description": "Exam timetables, rules, results, supplementary exams"
+    },
+    {
+      "intent": "library_services",
+      "category": "Library Services",
+      "description": "Library hours, borrowing, fines, online resources"
+    },
+    {
+      "intent": "student_support",
+      "category": "Student Support",
+      "description": "Counselling, welfare, academic support, disability support, complaints"
+    },
+    {
+      "intent": "department_contacts",
+      "category": "Contact University Departments",
+      "description": "Phone numbers, emails and locations of offices"
+    },
+    {
+      "intent": "general",
+      "category": "General",
+      "description": "Greetings, thanks, goodbye, menus and general help"
+    },
+    {
+      "intent": "out_of_scope",
+      "category": "General",
+      "description": "Questions unrelated to university life (weather, jokes, homework help, news ...) - answered with a polite redirect"
+    }
+  ],
+  "source_category_to_intent": {
+    "Registration": "registration",
+    "Tuition Fees": "tuition_fees",
+    "Admissions": "admissions",
+    "Academic Calendar": "academic_calendar",
+    "Accommodation": "accommodation",
+    "Examinations": "examinations",
+    "Library Services": "library_services",
+    "Student Support": "student_support",
+    "Department Contacts": "department_contacts",
+    "General": "general"
+  }
+}

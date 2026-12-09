@@ -1,0 +1,83 @@
+{
+  "model_version": "1.9",
+  "trained_at": "2026-12-03T00:19:36Z",
+  "algorithm": "TF-IDF (word 1-2 grams + char 2-4 grams) + LogisticRegression",
+  "parameters": {
+    "char_features": true,
+    "stop_words": null,
+    "min_df": 1,
+    "C": 50.0
+  },
+  "logistic_regression": {
+    "C": 50.0,
+    "solver": "lbfgs",
+    "max_iter": 3000,
+    "class_weight": "balanced"
+  },
+  "random_seed": 42,
+  "intents": [
+    "academic_calendar",
+    "accommodation",
+    "admissions",
+    "bot_identity",
+    "department_contacts",
+    "examinations",
+    "general",
+    "goodbye",
+    "library_services",
+    "not_resolved",
+    "out_of_scope",
+    "registration",
+    "student_support",
+    "thanks",
+    "tuition_fees"
+  ],
+  "tuned_threshold": 0.79,
+  "threshold_reason": "lowest threshold with accepted accuracy >= 0.95 and coverage >= 0.50 on validation data",
+  "dataset": {
+    "source": "csv",
+    "rows_loaded": 3326,
+    "rows_used": 2725,
+    "distinct_questions": 2521,
+    "intent_count": 15,
+    "train_rows": 2179,
+    "test_rows": 546,
+    "exact_duplicates_dropped": 0,
+    "template_variants_dropped": 601,
+    "rows_per_intent": {
+      "academic_calendar": 184,
+      "accommodation": 193,
+      "admissions": 233,
+      "bot_identity": 67,
+      "department_contacts": 257,
+      "examinations": 211,
+      "general": 176,
+      "goodbye": 33,
+      "library_services": 177,
+      "not_resolved": 76,
+      "out_of_scope": 313,
+      "registration": 219,
+      "student_support": 296,
+      "thanks": 57,
+      "tuition_fees": 233
+    },
+    "sources": {
+      "synthetic_manual_v3": 793,
+      "synthetic_manual_v2": 730,
+      "user_dataset": 399,
+      "synthetic_manual_v4": 397,
+      "synthetic_manual": 314,
+      "synthetic_manual_v5": 92
+    },
+    "warnings": [
+      "Classes are imbalanced (largest/smallest = 9.5). class_weight='balanced' is used."
+    ],
+    "fingerprint_sha256": "e96c50aec8a9eb5c8571ebb8a837fe194e31763ad207d3c8728560cd3d10a03c"
+  },
+  "libraries": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  },
+  "notes": ""
+}

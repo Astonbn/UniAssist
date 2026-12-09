@@ -1,0 +1,985 @@
+{
+  "samples": 451,
+  "accuracy": 0.8869,
+  "macro": {
+    "precision": 0.892,
+    "recall": 0.8897,
+    "f1": 0.8897
+  },
+  "weighted": {
+    "precision": 0.8898,
+    "recall": 0.8869,
+    "f1": 0.8872
+  },
+  "per_intent": {
+    "academic_calendar": {
+      "precision": 0.963,
+      "recall": 0.963,
+      "f1": 0.963,
+      "support": 27
+    },
+    "accommodation": {
+      "precision": 0.9302,
+      "recall": 0.8696,
+      "f1": 0.8989,
+      "support": 46
+    },
+    "admissions": {
+      "precision": 0.8889,
+      "recall": 0.9524,
+      "f1": 0.9195,
+      "support": 42
+    },
+    "department_contacts": {
+      "precision": 0.8611,
+      "recall": 0.8158,
+      "f1": 0.8378,
+      "support": 38
+    },
+    "examinations": {
+      "precision": 0.8947,
+      "recall": 0.9444,
+      "f1": 0.9189,
+      "support": 36
+    },
+    "general": {
+      "precision": 0.902,
+      "recall": 0.902,
+      "f1": 0.902,
+      "support": 51
+    },
+    "library_services": {
+      "precision": 0.9143,
+      "recall": 0.8,
+      "f1": 0.8533,
+      "support": 40
+    },
+    "out_of_scope": {
+      "precision": 0.8,
+      "recall": 0.8571,
+      "f1": 0.8276,
+      "support": 42
+    },
+    "registration": {
+      "precision": 0.9512,
+      "recall": 0.975,
+      "f1": 0.963,
+      "support": 40
+    },
+    "student_support": {
+      "precision": 0.7551,
+      "recall": 0.8409,
+      "f1": 0.7957,
+      "support": 44
+    },
+    "tuition_fees": {
+      "precision": 0.9512,
+      "recall": 0.8667,
+      "f1": 0.907,
+      "support": 45
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "academic_calendar",
+      "accommodation",
+      "admissions",
+      "department_contacts",
+      "examinations",
+      "general",
+      "library_services",
+      "out_of_scope",
+      "registration",
+      "student_support",
+      "tuition_fees"
+    ],
+    "matrix": [
+      [
+        26,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        40,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        40,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        31,
+        2,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        34,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        46,
+        0,
+        3,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        32,
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        36,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        39,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        37,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        39
+      ]
+    ]
+  },
+  "classification_report": "                     precision    recall  f1-score   support\n\n  academic_calendar       0.96      0.96      0.96        27\n      accommodation       0.93      0.87      0.90        46\n         admissions       0.89      0.95      0.92        42\ndepartment_contacts       0.86      0.82      0.84        38\n       examinations       0.89      0.94      0.92        36\n            general       0.90      0.90      0.90        51\n   library_services       0.91      0.80      0.85        40\n       out_of_scope       0.80      0.86      0.83        42\n       registration       0.95      0.97      0.96        40\n    student_support       0.76      0.84      0.80        44\n       tuition_fees       0.95      0.87      0.91        45\n\n           accuracy                           0.89       451\n          macro avg       0.89      0.89      0.89       451\n       weighted avg       0.89      0.89      0.89       451\n",
+  "at_threshold": {
+    "threshold": 0.75,
+    "samples": 451,
+    "accepted": 362,
+    "coverage": 0.8027,
+    "accepted_accuracy": 0.9448,
+    "mean_confidence_correct": 0.9009,
+    "mean_confidence_wrong": 0.6213
+  },
+  "model_version": "1.4",
+  "evaluated_at": "2026-12-03T00:08:53Z",
+  "test_set": "group-disjoint hold-out (20% of distinct questions), never used for fitting or tuning",
+  "tuning": {
+    "folds": 5,
+    "candidates": [
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": "english",
+          "min_df": 1,
+          "C": 20.0
+        },
+        "cv_macro_f1": 0.869,
+        "cv_macro_f1_std": 0.0152,
+        "cv_accuracy": 0.8661,
+        "cv_log_loss": 0.4747
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": null,
+          "min_df": 1,
+          "C": 50.0
+        },
+        "cv_macro_f1": 0.8677,
+        "cv_macro_f1_std": 0.0154,
+        "cv_accuracy": 0.8661,
+        "cv_log_loss": 0.4386
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": "english",
+          "min_df": 1,
+          "C": 5.0
+        },
+        "cv_macro_f1": 0.8675,
+        "cv_macro_f1_std": 0.0135,
+        "cv_accuracy": 0.8649,
+        "cv_log_loss": 0.5465
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": null,
+          "min_df": 1,
+          "C": 20.0
+        },
+        "cv_macro_f1": 0.8674,
+        "cv_macro_f1_std": 0.0111,
+        "cv_accuracy": 0.866,
+        "cv_log_loss": 0.4533
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": "english",
+          "min_df": 1,
+          "C": 50.0
+        },
+        "cv_macro_f1": 0.8673,
+        "cv_macro_f1_std": 0.0145,
+        "cv_accuracy": 0.8644,
+        "cv_log_loss": 0.4646
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": null,
+          "min_df": 2,
+          "C": 50.0
+        },
+        "cv_macro_f1": 0.8667,
+        "cv_macro_f1_std": 0.0132,
+        "cv_accuracy": 0.8655,
+        "cv_log_loss": 0.4504
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": null,
+          "min_df": 2,
+          "C": 20.0
+        },
+        "cv_macro_f1": 0.8654,
+        "cv_macro_f1_std": 0.0134,
+        "cv_accuracy": 0.8644,
+        "cv_log_loss": 0.4585
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": null,
+          "min_df": 1,
+          "C": 5.0
+        },
+        "cv_macro_f1": 0.8644,
+        "cv_macro_f1_std": 0.0089,
+        "cv_accuracy": 0.8627,
+        "cv_log_loss": 0.5343
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": null,
+          "min_df": 2,
+          "C": 5.0
+        },
+        "cv_macro_f1": 0.8617,
+        "cv_macro_f1_std": 0.0128,
+        "cv_accuracy": 0.8605
+      },
+      {
+        "params": {
+          "char_features": true,
+          "stop_words": "english",
+          "min_df": 2,
+          "C": 5.0
+        },
+        "cv_macro_f1": 0.861,
+        "cv_macro_f1_std": 0.015,
+        "cv_accuracy": 0.8583
+      }
+    ],
+    "candidates_tried": 32,
+    "selected": {
+      "params": {
+        "char_features": true,
+        "stop_words": null,
+        "min_df": 1,
+        "C": 50.0
+      },
+      "cv_macro_f1": 0.8677,
+      "cv_macro_f1_std": 0.0154,
+      "cv_accuracy": 0.8661,
+      "cv_log_loss": 0.4386
+    }
+  },
+  "threshold_curve": [
+    {
+      "threshold": 0.3,
+      "coverage": 0.9861,
+      "accepted_accuracy": 0.8732
+    },
+    {
+      "threshold": 0.31,
+      "coverage": 0.9839,
+      "accepted_accuracy": 0.8746
+    },
+    {
+      "threshold": 0.32,
+      "coverage": 0.9817,
+      "accepted_accuracy": 0.876
+    },
+    {
+      "threshold": 0.33,
+      "coverage": 0.98,
+      "accepted_accuracy": 0.8763
+    },
+    {
+      "threshold": 0.34,
+      "coverage": 0.9767,
+      "accepted_accuracy": 0.8771
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 0.9733,
+      "accepted_accuracy": 0.8801
+    },
+    {
+      "threshold": 0.36,
+      "coverage": 0.9694,
+      "accepted_accuracy": 0.8825
+    },
+    {
+      "threshold": 0.37,
+      "coverage": 0.9622,
+      "accepted_accuracy": 0.8868
+    },
+    {
+      "threshold": 0.38,
+      "coverage": 0.9605,
+      "accepted_accuracy": 0.8883
+    },
+    {
+      "threshold": 0.39,
+      "coverage": 0.9594,
+      "accepted_accuracy": 0.8882
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9572,
+      "accepted_accuracy": 0.8891
+    },
+    {
+      "threshold": 0.41,
+      "coverage": 0.9539,
+      "accepted_accuracy": 0.891
+    },
+    {
+      "threshold": 0.42,
+      "coverage": 0.95,
+      "accepted_accuracy": 0.8935
+    },
+    {
+      "threshold": 0.43,
+      "coverage": 0.9477,
+      "accepted_accuracy": 0.8933
+    },
+    {
+      "threshold": 0.44,
+      "coverage": 0.9433,
+      "accepted_accuracy": 0.8945
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.9405,
+      "accepted_accuracy": 0.8954
+    },
+    {
+      "threshold": 0.46,
+      "coverage": 0.935,
+      "accepted_accuracy": 0.8966
+    },
+    {
+      "threshold": 0.47,
+      "coverage": 0.9288,
+      "accepted_accuracy": 0.8983
+    },
+    {
+      "threshold": 0.48,
+      "coverage": 0.9238,
+      "accepted_accuracy": 0.8989
+    },
+    {
+      "threshold": 0.49,
+      "coverage": 0.9205,
+      "accepted_accuracy": 0.8998
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9172,
+      "accepted_accuracy": 0.9018
+    },
+    {
+      "threshold": 0.51,
+      "coverage": 0.9122,
+      "accepted_accuracy": 0.9031
+    },
+    {
+      "threshold": 0.52,
+      "coverage": 0.9038,
+      "accepted_accuracy": 0.9071
+    },
+    {
+      "threshold": 0.53,
+      "coverage": 0.8983,
+      "accepted_accuracy": 0.9084
+    },
+    {
+      "threshold": 0.54,
+      "coverage": 0.8938,
+      "accepted_accuracy": 0.9104
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.8866,
+      "accepted_accuracy": 0.9135
+    },
+    {
+      "threshold": 0.56,
+      "coverage": 0.8799,
+      "accepted_accuracy": 0.9166
+    },
+    {
+      "threshold": 0.57,
+      "coverage": 0.8744,
+      "accepted_accuracy": 0.918
+    },
+    {
+      "threshold": 0.58,
+      "coverage": 0.8699,
+      "accepted_accuracy": 0.9208
+    },
+    {
+      "threshold": 0.59,
+      "coverage": 0.8594,
+      "accepted_accuracy": 0.9237
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.8549,
+      "accepted_accuracy": 0.9239
+    },
+    {
+      "threshold": 0.61,
+      "coverage": 0.8527,
+      "accepted_accuracy": 0.925
+    },
+    {
+      "threshold": 0.62,
+      "coverage": 0.8466,
+      "accepted_accuracy": 0.9271
+    },
+    {
+      "threshold": 0.63,
+      "coverage": 0.841,
+      "accepted_accuracy": 0.928
+    },
+    {
+      "threshold": 0.64,
+      "coverage": 0.8355,
+      "accepted_accuracy": 0.9308
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.8299,
+      "accepted_accuracy": 0.933
+    },
+    {
+      "threshold": 0.66,
+      "coverage": 0.8243,
+      "accepted_accuracy": 0.9346
+    },
+    {
+      "threshold": 0.67,
+      "coverage": 0.8199,
+      "accepted_accuracy": 0.9376
+    },
+    {
+      "threshold": 0.68,
+      "coverage": 0.8138,
+      "accepted_accuracy": 0.9392
+    },
+    {
+      "threshold": 0.69,
+      "coverage": 0.8077,
+      "accepted_accuracy": 0.9408
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.8027,
+      "accepted_accuracy": 0.9418
+    },
+    {
+      "threshold": 0.71,
+      "coverage": 0.796,
+      "accepted_accuracy": 0.9427
+    },
+    {
+      "threshold": 0.72,
+      "coverage": 0.7932,
+      "accepted_accuracy": 0.9432
+    },
+    {
+      "threshold": 0.73,
+      "coverage": 0.7871,
+      "accepted_accuracy": 0.9449
+    },
+    {
+      "threshold": 0.74,
+      "coverage": 0.7782,
+      "accepted_accuracy": 0.9464
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.766,
+      "accepted_accuracy": 0.9514
+    },
+    {
+      "threshold": 0.76,
+      "coverage": 0.7565,
+      "accepted_accuracy": 0.9522
+    },
+    {
+      "threshold": 0.77,
+      "coverage": 0.751,
+      "accepted_accuracy": 0.9519
+    },
+    {
+      "threshold": 0.78,
+      "coverage": 0.7449,
+      "accepted_accuracy": 0.9522
+    },
+    {
+      "threshold": 0.79,
+      "coverage": 0.7349,
+      "accepted_accuracy": 0.9531
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.7276,
+      "accepted_accuracy": 0.9557
+    },
+    {
+      "threshold": 0.81,
+      "coverage": 0.7182,
+      "accepted_accuracy": 0.9582
+    },
+    {
+      "threshold": 0.82,
+      "coverage": 0.7087,
+      "accepted_accuracy": 0.9584
+    },
+    {
+      "threshold": 0.83,
+      "coverage": 0.7026,
+      "accepted_accuracy": 0.9604
+    },
+    {
+      "threshold": 0.84,
+      "coverage": 0.6926,
+      "accepted_accuracy": 0.9623
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.6826,
+      "accepted_accuracy": 0.9642
+    },
+    {
+      "threshold": 0.86,
+      "coverage": 0.6681,
+      "accepted_accuracy": 0.9642
+    },
+    {
+      "threshold": 0.87,
+      "coverage": 0.6559,
+      "accepted_accuracy": 0.9653
+    },
+    {
+      "threshold": 0.88,
+      "coverage": 0.6442,
+      "accepted_accuracy": 0.9655
+    },
+    {
+      "threshold": 0.89,
+      "coverage": 0.6242,
+      "accepted_accuracy": 0.9679
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.6076,
+      "accepted_accuracy": 0.9707
+    },
+    {
+      "threshold": 0.91,
+      "coverage": 0.5892,
+      "accepted_accuracy": 0.9736
+    },
+    {
+      "threshold": 0.92,
+      "coverage": 0.5686,
+      "accepted_accuracy": 0.9736
+    },
+    {
+      "threshold": 0.93,
+      "coverage": 0.5459,
+      "accepted_accuracy": 0.9756
+    },
+    {
+      "threshold": 0.94,
+      "coverage": 0.5236,
+      "accepted_accuracy": 0.9766
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.5036,
+      "accepted_accuracy": 0.9779
+    }
+  ],
+  "threshold_selection": {
+    "value": 0.75,
+    "reason": "lowest threshold with accepted accuracy >= 0.95 and coverage >= 0.50 on validation data",
+    "based_on": "out-of-fold predictions on the training split"
+  },
+  "challenge_set": {
+    "samples": 64,
+    "accuracy": 0.8594,
+    "macro": {
+      "precision": 0.8714,
+      "recall": 0.8636,
+      "f1": 0.8582
+    },
+    "weighted": {
+      "precision": 0.8778,
+      "recall": 0.8594,
+      "f1": 0.86
+    },
+    "per_intent": {
+      "academic_calendar": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "accommodation": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "support": 6
+      },
+      "admissions": {
+        "precision": 0.8,
+        "recall": 0.6667,
+        "f1": 0.7273,
+        "support": 6
+      },
+      "department_contacts": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "examinations": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      },
+      "general": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "library_services": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      },
+      "out_of_scope": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 4
+      },
+      "registration": {
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1": 0.8333,
+        "support": 6
+      },
+      "student_support": {
+        "precision": 0.5714,
+        "recall": 0.6667,
+        "f1": 0.6154,
+        "support": 6
+      },
+      "tuition_fees": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "academic_calendar",
+        "accommodation",
+        "admissions",
+        "department_contacts",
+        "examinations",
+        "general",
+        "library_services",
+        "out_of_scope",
+        "registration",
+        "student_support",
+        "tuition_fees"
+      ],
+      "matrix": [
+        [
+          5,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "classification_report": "                     precision    recall  f1-score   support\n\n  academic_calendar       1.00      0.83      0.91         6\n      accommodation       1.00      0.67      0.80         6\n         admissions       0.80      0.67      0.73         6\ndepartment_contacts       1.00      0.83      0.91         6\n       examinations       0.86      1.00      0.92         6\n            general       1.00      1.00      1.00         6\n   library_services       0.86      1.00      0.92         6\n       out_of_scope       0.67      1.00      0.80         4\n       registration       0.83      0.83      0.83         6\n    student_support       0.57      0.67      0.62         6\n       tuition_fees       1.00      1.00      1.00         6\n\n           accuracy                           0.86        64\n          macro avg       0.87      0.86      0.86        64\n       weighted avg       0.88      0.86      0.86        64\n",
+    "at_threshold": {
+      "threshold": 0.75,
+      "samples": 64,
+      "accepted": 50,
+      "coverage": 0.7812,
+      "accepted_accuracy": 0.92,
+      "mean_confidence_correct": 0.9041,
+      "mean_confidence_wrong": 0.6824
+    }
+  },
+  "limitations": [
+    "The built-in dataset is largely synthetic (templated and hand-written); real student wording will differ.",
+    "Scores are measured on questions similar in style to the training data; expect lower accuracy on unseen phrasing.",
+    "Model confidence is a probability estimate, not a guarantee of correctness."
+  ]
+}
