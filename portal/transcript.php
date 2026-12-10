@@ -33,7 +33,7 @@ if ($sid > 0) {
 }
 list($sems, $cgpa, $earned) = Results::transcript((int) $stu['id']);
 View::portalHeader('Transcript', $sid > 0 ? 'portal/students.php' : 'portal/my-results.php');
-echo '<div class="ums-card transcript"><div class="row-between"><div><h2>' . e(setting('institution_name', 'Mukani University')) . '</h2><p class="muted">Academic transcript</p></div><div class="no-print"><button type="button" class="btn btn-light" data-print><i class="fa-solid fa-print" aria-hidden="true"></i> Print</button></div></div>';
+echo '<div class="ums-card transcript"><div class="row-between"><div><h2>' . e(setting('institution_name', 'Mukuni University')) . '</h2><p class="muted">Academic transcript</p></div><div class="no-print"><button type="button" class="btn btn-light" data-print><i class="fa-solid fa-print" aria-hidden="true"></i> Print</button></div></div>';
 echo '<dl class="kv"><dt>Name</dt><dd><strong>' . e($stu['full_name']) . '</strong></dd><dt>Student number</dt><dd>' . e($stu['student_number']) . '</dd><dt>Programme</dt><dd>' . e($stu['programme_name']) . '</dd><dt>Status</dt><dd>' . e(ucfirst($stu['status'])) . '</dd><dt>Issued</dt><dd>' . e(date('j M Y')) . '</dd></dl>';
 if (!$sems) { echo '<p class="muted">No published results yet.</p>'; }
 foreach ($sems as $s) {

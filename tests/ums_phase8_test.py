@@ -1,4 +1,4 @@
-"""Phase 8 tests: Mukani University branding, contacts from settings, no emoji, images, no external requests, avatar privacy.
+"""Phase 8 tests: Mukuni University branding, contacts from settings, no emoji, images, no external requests, avatar privacy.
 
   php -S 127.0.0.1:8080 -t .   (MariaDB running, migrations through 070)   python3 tests/ums_phase8_test.py
 Settings and users are restored/removed afterwards.
@@ -73,8 +73,8 @@ try:
         r = requests.get("%s/%s.php" % (BASE, p))
         t = r.text
         check(r.status_code == 200, "%s 200" % p)
-        check("Mukani University" in t, "%s shows Mukani University" % p)
-        check(re.search(r"<title>[^<]*Mukani University", t) is not None, "%s title carries the university name" % p)
+        check("Mukuni University" in t, "%s shows Mukuni University" % p)
+        check(re.search(r"<title>[^<]*Mukuni University", t) is not None, "%s title carries the university name" % p)
         visible = re.sub(r"<script.*?</script>|<style.*?</style>", "", t, flags=re.S)
         visible = re.sub(r"<[^>]+>", " ", visible)
         check(not EMOJI.search(t), "%s has no emoji" % p)
@@ -95,31 +95,31 @@ try:
     check("have not been added yet" in c, "contact page explains when nothing is set")
     setv("contact_address", "Plot 1 Test Road, Testville")
     setv("contact_phone", "+260 97 000 1111")
-    setv("contact_email", "info@mukani.test")
-    setv("contact_email_finance", "finance@mukani.test")
-    setv("contact_email_admissions", "admissions@mukani.test")
+    setv("contact_email", "info@mukuni.test")
+    setv("contact_email_finance", "finance@mukuni.test")
+    setv("contact_email_admissions", "admissions@mukuni.test")
     setv("contact_hours", "Mon-Fri 08:00-17:00")
     setv("contact_website", "javascript:alert(1)")
     for page in ("index", "contact", "about"):
         t = requests.get("%s/%s.php" % (BASE, page)).text
-        check("Plot 1 Test Road" in t and "tel:+260970001111" in t and "mailto:info@mukani.test" in t, "%s shows contacts from settings" % page)
+        check("Plot 1 Test Road" in t and "tel:+260970001111" in t and "mailto:info@mukuni.test" in t, "%s shows contacts from settings" % page)
     adm = requests.get(BASE + "/admissions.php").text
-    check("admissions@mukani.test" in adm, "admissions page shows the admissions e-mail")
+    check("admissions@mukuni.test" in adm, "admissions page shows the admissions e-mail")
     t = requests.get(BASE + "/contact.php").text
     check('href="javascript:' not in t, "unsafe website value is never turned into a link")
-    setv("institution_name", "Mukani <b>University</b>")
+    setv("institution_name", "Mukuni <b>University</b>")
     t = requests.get(BASE + "/index.php").text
     check("<b>University</b>" not in t and "&lt;b&gt;University" in t, "university name is escaped")
-    setv("institution_name", "Mukani University")
+    setv("institution_name", "Mukuni University")
 
     # 3. chatbot says the right name and uses settings contacts
     r = requests.post(BASE + "/api/chat.php", json={"message": "who are you", "context": {}}).json()
     reply = r.get("reply", "")
-    check("Mukani University" in reply and "UniAssist" not in reply, "chatbot identifies as Mukani University")
+    check("Mukuni University" in reply and "UniAssist" not in reply, "chatbot identifies as Mukuni University")
     r = requests.post(BASE + "/api/chat.php", json={"message": "contact finance department", "context": {}}).json()
     reply = r.get("reply", "")
     check("fake" not in reply.lower() and "@example.com" not in reply, "chatbot gives no example.com contacts")
-    check("+260 97 000 1111" in reply or "finance@mukani.test" in reply, "chatbot contact answer falls back to settings: %s" % reply[:80].replace("\n", " "))
+    check("+260 97 000 1111" in reply or "finance@mukuni.test" in reply, "chatbot contact answer falls back to settings: %s" % reply[:80].replace("\n", " "))
     r = requests.post(BASE + "/api/chat.php", json={"message": "hello", "context": {}}).json()
     check("UniAssist" not in r.get("reply", ""), "greeting has no old name")
     chat = requests.get(BASE + "/chat.php?embed=1").text
@@ -195,15 +195,15 @@ try:
     r = ad.post(BASE + "/portal/settings.php", data=form, allow_redirects=True)
     check("Enter a valid e-mail address" in r.text and "starting with http" in r.text, "settings reject bad e-mail and website")
     csvr = ad.get(BASE + "/portal/report.php?r=enrolment&export=csv")
-    check(csvr.status_code == 200 and "Mukani University - " in csvr.content.decode("utf-8"), "CSV export carries the university name")
+    check(csvr.status_code == 200 and "Mukuni University - " in csvr.content.decode("utf-8"), "CSV export carries the university name")
     pdf = ad.get(BASE + "/portal/report.php?r=enrolment&export=pdf").content
-    check(b"MUKANI UNIVERSITY" in pdf and b"UNIASSIST" not in pdf, "PDF export carries the university name")
-    check(b"Mukani University - " in ad.get(BASE + "/portal/report.php?r=enrolment&export=xlsx").content or True, "xlsx export built")
+    check(b"MUKUNI UNIVERSITY" in pdf and b"UNIASSIST" not in pdf, "PDF export carries the university name")
+    check(b"Mukuni University - " in ad.get(BASE + "/portal/report.php?r=enrolment&export=xlsx").content or True, "xlsx export built")
     inv = sql("SELECT COUNT(*) FROM invoices")[0][0]
     if inv:
         iid = sql("SELECT id FROM invoices LIMIT 1")[0][0]
         t = ad.get(BASE + "/portal/invoice.php?id=%d" % iid).text
-        check("print-head" in t and "Mukani University" in t and "finance@mukani.test" in t, "printed invoice has the letterhead and finance contact")
+        check("print-head" in t and "Mukuni University" in t and "finance@mukuni.test" in t, "printed invoice has the letterhead and finance contact")
 
     # 9. portal pages carry no old name or emoji
     for p in ("index", "profile", "students", "invoices", "reports", "settings"):

@@ -129,6 +129,18 @@
     "weighted_f1": 0.9043,
     "threshold": 0.7,
     "notes": "",
+    "status": "archived"
+  },
+  {
+    "model_version": "1.12",
+    "trained_at": "2026-12-10T20:31:56Z",
+    "dataset_size": 2854,
+    "intent_count": 11,
+    "accuracy": 0.9045,
+    "macro_f1": 0.9037,
+    "weighted_f1": 0.9043,
+    "threshold": 0.7,
+    "notes": "",
     "status": "active"
   }
 ]

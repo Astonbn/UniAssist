@@ -181,7 +181,7 @@ try:
         rd = pypdf.PdfReader(io.BytesIO(p_r.content))
         txt = "".join(pg.extract_text() or "" for pg in rd.pages)
         check(len(rd.pages) >= 1 and "ZT6S1" in txt and "600.00" in txt, "pdf(pypdf): parses, contains student and balance")
-        check("MUKANI UNIVERSITY" in txt, "pdf(pypdf): branded header")
+        check("MUKUNI UNIVERSITY" in txt, "pdf(pypdf): branded header")
     except ImportError:
         print("note: pypdf not installed, deeper pdf checks skipped")
 

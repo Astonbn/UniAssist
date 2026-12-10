@@ -7,7 +7,7 @@ const UNIASSIST_INFO_SETTING   = 'Chatbot Setting';
 const UNIASSIST_INFO_SUGGESTED = 'Suggested Question';
 const UNIASSIST_GENERAL_CATEGORY = 'General';
 
-const UNIASSIST_DEFAULT_WELCOME = "Hello. Welcome to Mukani University. I am the university information assistant and I can help you find information about registration, fees, admissions, accommodation, academic calendars, examinations and other student services. What would you like help with today?";
+const UNIASSIST_DEFAULT_WELCOME = "Hello. Welcome to Mukuni University. I am the university information assistant and I can help you find information about registration, fees, admissions, accommodation, academic calendars, examinations and other student services. What would you like help with today?";
 const UNIASSIST_DEFAULT_FALLBACK = "I'm sorry, I couldn't find an answer to your question in my information database. You can try asking about registration, tuition fees, admissions, accommodation, examinations, academic calendars, library services or student support.";
 
 /** HTML-escape a value for safe output (XSS protection). */
@@ -145,7 +145,7 @@ function inst_name()
 {
     static $n = null;
     if ($n === null) {
-        $n = 'Mukani University';
+        $n = 'Mukuni University';
         try {
             $st = db()->prepare("SELECT setting_value FROM system_settings WHERE setting_key = 'institution_name'");
             $st->execute();

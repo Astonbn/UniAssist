@@ -249,8 +249,8 @@
     "mean_confidence_correct": 0.9098,
     "mean_confidence_wrong": 0.635
   },
-  "model_version": "1.11",
-  "evaluated_at": "2026-12-03T00:22:32Z",
+  "model_version": "1.12",
+  "evaluated_at": "2026-12-10T20:31:56Z",
   "test_set": "group-disjoint hold-out (20% of distinct questions), never used for fitting or tuning",
   "tuning": {
     "folds": 5,

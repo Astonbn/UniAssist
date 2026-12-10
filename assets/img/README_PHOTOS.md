@@ -1,7 +1,7 @@
-# Photos for the Mukani University website
+# Photos for the Mukuni University website
 
 The site shows a photo only when the file exists, so nothing breaks while photos are missing. Add your own photographs
-(of Mukani University) to `assets/img/source/` with these exact names, then run `python3 tools/optimize_images.py`.
+(of Mukuni University) to `assets/img/source/` with these exact names, then run `python3 tools/optimize_images.py`.
 
 | File name (jpg or png) | What to photograph | Used on | Minimum size |
 |---|---|---|---|

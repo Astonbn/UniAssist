@@ -24,11 +24,11 @@ INSERT INTO system_settings (setting_key, setting_value) VALUES ('photo_alt_logi
 INSERT IGNORE INTO system_settings (setting_key, setting_value) VALUES ('contact_address',''),('contact_phone',''),('contact_email',''),('contact_phone_admissions',''),('contact_email_admissions',''),('contact_email_finance',''),('contact_email_registrar',''),('contact_hours',''),('contact_website','');
 UPDATE system_settings SET setting_value = 'Plot 1, University Road, Lusaka, Zambia. P.O. Box 10000, Lusaka' WHERE setting_key = 'contact_address' AND setting_value = '';
 UPDATE system_settings SET setting_value = '+260 211 000 100' WHERE setting_key = 'contact_phone' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'info@mukani.example' WHERE setting_key = 'contact_email' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'info@mukuni.example' WHERE setting_key = 'contact_email' AND setting_value = '';
 UPDATE system_settings SET setting_value = '+260 211 000 101' WHERE setting_key = 'contact_phone_admissions' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'admissions@mukani.example' WHERE setting_key = 'contact_email_admissions' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'finance@mukani.example' WHERE setting_key = 'contact_email_finance' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'registrar@mukani.example' WHERE setting_key = 'contact_email_registrar' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'admissions@mukuni.example' WHERE setting_key = 'contact_email_admissions' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'finance@mukuni.example' WHERE setting_key = 'contact_email_finance' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'registrar@mukuni.example' WHERE setting_key = 'contact_email_registrar' AND setting_value = '';
 UPDATE system_settings SET setting_value = 'Monday to Friday, 08:00 to 17:00' WHERE setting_key = 'contact_hours' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'https://www.mukani.example' WHERE setting_key = 'contact_website' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'Mukani University offers undergraduate and postgraduate programmes across its faculties. Applicants, students and staff use this portal to apply, register for courses, pay fees, follow timetables and view results online.' WHERE setting_key = 'site_intro_text' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'https://www.mukuni.example' WHERE setting_key = 'contact_website' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'Mukuni University offers undergraduate and postgraduate programmes across its faculties. Applicants, students and staff use this portal to apply, register for courses, pay fees, follow timetables and view results online.' WHERE setting_key = 'site_intro_text' AND setting_value = '';

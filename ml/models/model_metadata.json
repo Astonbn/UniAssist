@@ -1,6 +1,6 @@
 {
-  "model_version": "1.11",
-  "trained_at": "2026-12-03T00:22:32Z",
+  "model_version": "1.12",
+  "trained_at": "2026-12-10T20:31:56Z",
   "algorithm": "TF-IDF (word 1-2 grams + char 2-4 grams) + LogisticRegression",
   "parameters": {
     "char_features": true,
@@ -69,8 +69,8 @@
   },
   "libraries": {
     "scikit-learn": "1.9.1",
-    "numpy": "2.5.3",
-    "pandas": "3.0.5"
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
   },
   "notes": ""
 }

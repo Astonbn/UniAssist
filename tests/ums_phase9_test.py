@@ -147,7 +147,7 @@ try:
     # ---- photo management
     check(stu.get(BASE + "/portal/site-photos.php").status_code == 403 and fin.get(BASE + "/portal/site-photos.php").status_code == 403, "only settings managers open Site photos")
     check(requests.get(BASE + "/portal/site-photos.php", allow_redirects=False).status_code == 302, "anonymous redirected from Site photos")
-    sql("UPDATE system_settings SET setting_value='a@mukani.example' WHERE setting_key='contact_email_admissions'")
+    sql("UPDATE system_settings SET setting_value='a@mukuni.example' WHERE setting_key='contact_email_admissions'")
     page = sa.get(BASE + "/portal/site-photos.php").text
     check("Contact details" in page and "Placeholder contact details are in use" in page, "page warns that placeholder contact details are in use")
 

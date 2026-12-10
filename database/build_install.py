@@ -32,7 +32,7 @@ parts = [
     "SET FOREIGN_KEY_CHECKS = 0;\n",
     "-- ===== part 1: chatbot tables and starter answers =====\n" + base,
 ]
-for name in ("001_hybrid_ml.sql", "002_seed_training_examples.sql", "004_unknown_question_handling.sql", "010_ums_foundation.sql", "020_admissions_students_registration.sql", "030_teaching_timetable_results.sql", "040_finance_accommodation_library_requests_hr.sql", "050_chatbot_personal_integration.sql", "060_reports.sql", "070_branding_contact.sql", "080_premium_ui.sql", "090_sample_photos_contacts.sql"):
+for name in ("001_hybrid_ml.sql", "002_seed_training_examples.sql", "004_unknown_question_handling.sql", "010_ums_foundation.sql", "020_admissions_students_registration.sql", "030_teaching_timetable_results.sql", "040_finance_accommodation_library_requests_hr.sql", "050_chatbot_personal_integration.sql", "060_reports.sql", "070_branding_contact.sql", "080_premium_ui.sql", "090_sample_photos_contacts.sql", "100_mukuni_name.sql"):
     parts.append("-- ===== %s =====\n%s" % (name, (root / "migrations" / name).read_text(encoding="utf-8")))
 parts.append("SET FOREIGN_KEY_CHECKS = 1;\n")
 (root / "ums_install.sql").write_text("\n".join(parts), encoding="utf-8")

@@ -5349,21 +5349,21 @@ INSERT IGNORE INTO role_permissions (role_id, permission_id) SELECT r.id, p.id F
  WHERE r.role_key IN ('registrar','finance_officer','accommodation_officer','librarian','hr_officer') AND p.perm_key = 'reports.view';
 
 -- ===== 070_branding_contact.sql =====
--- Phase 8: Mukani University branding and contact settings. Safe to run more than once.
+-- Phase 8: Mukuni University branding and contact settings. Safe to run more than once.
 -- Only settings, sample text and placeholder contact values are touched.
 USE uniassist_ums;
 
 INSERT IGNORE INTO system_settings (setting_key, setting_value) VALUES
- ('institution_name', 'Mukani University'),
+ ('institution_name', 'Mukuni University'),
  ('institution_tagline', ''),
- ('university_short_name', 'Mukani'),
+ ('university_short_name', 'Mukuni'),
  ('contact_phone', ''), ('contact_email', ''), ('contact_address', ''),
  ('contact_phone_admissions', ''), ('contact_email_admissions', ''),
  ('contact_email_finance', ''), ('contact_email_registrar', ''),
  ('contact_hours', ''), ('contact_website', ''), ('contact_facebook', ''), ('contact_map_url', '');
 
 -- Replace the old default name and the old marketing tagline
-UPDATE system_settings SET setting_value = 'Mukani University' WHERE setting_key = 'institution_name' AND setting_value IN ('', 'UniAssist University');
+UPDATE system_settings SET setting_value = 'Mukuni University' WHERE setting_key = 'institution_name' AND setting_value IN ('', 'UniAssist University');
 UPDATE system_settings SET setting_value = '' WHERE setting_key = 'institution_tagline' AND setting_value LIKE 'One Platform.%';
 
 -- Remove the sample contact values shipped earlier, so no fake number or address is ever shown
@@ -5376,21 +5376,21 @@ UPDATE department_contacts SET office_location = '' WHERE office_location LIKE '
 UPDATE department_contacts SET description = TRIM(REPLACE(description, 'Sample placeholder - replace with official details.', '')) WHERE description LIKE '%Sample placeholder%';
 
 -- Welcome notice
-UPDATE announcements SET title = 'Welcome to the Mukani University student portal',
+UPDATE announcements SET title = 'Welcome to the Mukuni University student portal',
  body = 'Students, applicants and staff can sign in to the portal to register for courses, view fees and results, and send requests. The assistant in the bottom-right corner answers questions about registration, fees and examinations.'
  WHERE title = 'Welcome to the UniAssist platform';
 
 -- Chatbot wording: the assistant speaks for the university (idempotent REPLACE calls)
-UPDATE university_information SET content = REPLACE(content, 'Welcome to UniAssist, your university information assistant. I''m here', 'Welcome to Mukani University. I am the university information assistant and I can help') WHERE content LIKE '%Welcome to UniAssist, your%';
-UPDATE university_information SET content = REPLACE(content, 'I''m UniAssist, the university''s virtual student assistant', 'I am the Mukani University virtual student assistant');
-UPDATE university_information SET content = REPLACE(content, 'I''m UniAssist, the university''s student assistant', 'I am the Mukani University student assistant');
-UPDATE university_information SET content = REPLACE(content, 'UniAssist', 'Mukani University') WHERE content LIKE '%UniAssist%';
-UPDATE chatbot_rules SET response = REPLACE(response, 'I''m UniAssist, the university information assistant', 'I am the Mukani University information assistant');
-UPDATE chatbot_rules SET response = REPLACE(response, 'I''m UniAssist, a university information assistant', 'I am the Mukani University information assistant');
+UPDATE university_information SET content = REPLACE(content, 'Welcome to UniAssist, your university information assistant. I''m here', 'Welcome to Mukuni University. I am the university information assistant and I can help') WHERE content LIKE '%Welcome to UniAssist, your%';
+UPDATE university_information SET content = REPLACE(content, 'I''m UniAssist, the university''s virtual student assistant', 'I am the Mukuni University virtual student assistant');
+UPDATE university_information SET content = REPLACE(content, 'I''m UniAssist, the university''s student assistant', 'I am the Mukuni University student assistant');
+UPDATE university_information SET content = REPLACE(content, 'UniAssist', 'Mukuni University') WHERE content LIKE '%UniAssist%';
+UPDATE chatbot_rules SET response = REPLACE(response, 'I''m UniAssist, the university information assistant', 'I am the Mukuni University information assistant');
+UPDATE chatbot_rules SET response = REPLACE(response, 'I''m UniAssist, a university information assistant', 'I am the Mukuni University information assistant');
 UPDATE chatbot_rules SET response = REPLACE(response, 'UniAssist can help with these student services', 'I can help with these student services');
-UPDATE chatbot_rules SET response = REPLACE(response, 'UniAssist', 'Mukani University') WHERE response LIKE '%UniAssist%';
-UPDATE chatbot_rules SET keyword = CONCAT(keyword, ', who is mukani university, about mukani university, what is mukani university')
- WHERE keyword LIKE '%what is uniassist%' AND keyword NOT LIKE '%about mukani university%';
+UPDATE chatbot_rules SET response = REPLACE(response, 'UniAssist', 'Mukuni University') WHERE response LIKE '%UniAssist%';
+UPDATE chatbot_rules SET keyword = CONCAT(keyword, ', who is mukuni university, about mukuni university, what is mukuni university')
+ WHERE keyword LIKE '%what is uniassist%' AND keyword NOT LIKE '%about mukuni university%';
 
 -- ===== 080_premium_ui.sql =====
 -- Phase 9: premium interface. Adds optional social-link settings. Safe to run more than once.
@@ -5429,13 +5429,20 @@ INSERT INTO system_settings (setting_key, setting_value) VALUES ('photo_alt_logi
 INSERT IGNORE INTO system_settings (setting_key, setting_value) VALUES ('contact_address',''),('contact_phone',''),('contact_email',''),('contact_phone_admissions',''),('contact_email_admissions',''),('contact_email_finance',''),('contact_email_registrar',''),('contact_hours',''),('contact_website','');
 UPDATE system_settings SET setting_value = 'Plot 1, University Road, Lusaka, Zambia. P.O. Box 10000, Lusaka' WHERE setting_key = 'contact_address' AND setting_value = '';
 UPDATE system_settings SET setting_value = '+260 211 000 100' WHERE setting_key = 'contact_phone' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'info@mukani.example' WHERE setting_key = 'contact_email' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'info@mukuni.example' WHERE setting_key = 'contact_email' AND setting_value = '';
 UPDATE system_settings SET setting_value = '+260 211 000 101' WHERE setting_key = 'contact_phone_admissions' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'admissions@mukani.example' WHERE setting_key = 'contact_email_admissions' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'finance@mukani.example' WHERE setting_key = 'contact_email_finance' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'registrar@mukani.example' WHERE setting_key = 'contact_email_registrar' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'admissions@mukuni.example' WHERE setting_key = 'contact_email_admissions' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'finance@mukuni.example' WHERE setting_key = 'contact_email_finance' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'registrar@mukuni.example' WHERE setting_key = 'contact_email_registrar' AND setting_value = '';
 UPDATE system_settings SET setting_value = 'Monday to Friday, 08:00 to 17:00' WHERE setting_key = 'contact_hours' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'https://www.mukani.example' WHERE setting_key = 'contact_website' AND setting_value = '';
-UPDATE system_settings SET setting_value = 'Mukani University offers undergraduate and postgraduate programmes across its faculties. Applicants, students and staff use this portal to apply, register for courses, pay fees, follow timetables and view results online.' WHERE setting_key = 'site_intro_text' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'https://www.mukuni.example' WHERE setting_key = 'contact_website' AND setting_value = '';
+UPDATE system_settings SET setting_value = 'Mukuni University offers undergraduate and postgraduate programmes across its faculties. Applicants, students and staff use this portal to apply, register for courses, pay fees, follow timetables and view results online.' WHERE setting_key = 'site_intro_text' AND setting_value = '';
+
+-- ===== 100_mukuni_name.sql =====
+-- Phase 9c: correct the university name to "Mukuni University" (matches the official crest).
+UPDATE system_settings SET setting_value = REPLACE(REPLACE(setting_value, 'Mukani', 'Mukuni'), 'mukani', 'mukuni') WHERE setting_value LIKE '%ukani%';
+UPDATE announcements SET title = REPLACE(title, 'Mukani', 'Mukuni') WHERE title LIKE '%Mukani%';
+UPDATE chatbot_rules SET keyword = REPLACE(keyword, 'Mukani', 'Mukuni'), response = REPLACE(response, 'Mukani', 'Mukuni') WHERE keyword LIKE '%Mukani%' OR response LIKE '%Mukani%';
+UPDATE university_information SET content = REPLACE(content, 'Mukani', 'Mukuni') WHERE content LIKE '%Mukani%';
 
 SET FOREIGN_KEY_CHECKS = 1;

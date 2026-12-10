@@ -23,7 +23,7 @@ if (is_post()) {
                 if (Mailer::isConfigured()) {
                     $st = db()->prepare('SELECT email FROM users WHERE username = ? OR email = ? LIMIT 1');
                     $st->execute(array(mb_strtolower($identifier), mb_strtolower($identifier)));
-                    Mailer::send((string) $st->fetchColumn(), 'Reset your ' . setting('institution_name', 'Mukani University') . ' password',
+                    Mailer::send((string) $st->fetchColumn(), 'Reset your ' . setting('institution_name', 'Mukuni University') . ' password',
                         "Use this link within " . RESET_TOKEN_MINUTES . " minutes to choose a new password:\n\n" . $link . "\n\nIf you did not ask for this, ignore this message.");
                 } elseif (APP_ENV === 'development') {
                     $devLink = $link;   // development only: e-mail is not configured, so the link is shown on screen

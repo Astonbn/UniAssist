@@ -111,12 +111,14 @@ class View
         send_security_headers();
         header('Content-Type: text/html; charset=utf-8');
         echo '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">';
-        echo '<title>' . e($title) . ' | ' . e(setting('institution_name', 'Mukani University')) . '</title>';
+        echo '<title>' . e($title) . ' | ' . e(setting('institution_name', 'Mukuni University')) . '</title>';
         echo '<meta name="robots" content="' . ($bodyClass === 'public' ? 'index,follow' : 'noindex,nofollow') . '">';
         echo '<link rel="stylesheet" href="' . asset('assets/vendor/fontawesome/css/all.min.css') . '">';
         echo '<link rel="stylesheet" href="' . asset('assets/css/ums.css') . '">';
         echo '<link rel="stylesheet" href="' . asset('assets/css/premium.css') . '">';
-        if (is_file(UMS_ROOT . '/assets/img/favicon.ico')) {
+        if (is_file(UMS_ROOT . '/assets/img/favicon.png')) {
+            echo '<link rel="icon" type="image/png" href="' . asset('assets/img/favicon.png') . '">';
+        } elseif (is_file(UMS_ROOT . '/assets/img/favicon.ico')) {
             echo '<link rel="icon" href="' . asset('assets/img/favicon.ico') . '">';
         }
         echo '</head><body class="ums-' . e($bodyClass) . '">';
@@ -125,21 +127,21 @@ class View
     /** Institution name (settings). */
     public static function name()
     {
-        return setting('institution_name', 'Mukani University');
+        return setting('institution_name', 'Mukuni University');
     }
 
     /** Logo image when assets/img/logo.svg (or .png) exists, otherwise a plain text wordmark. */
     public static function brand($light = false, $href = 'index.php')
     {
         $logo = '';
-        foreach (array('logo.svg', 'logo.png') as $f) {
+        foreach (array('logo.svg', 'logo-crest.png', 'logo.png') as $f) {
             if (is_file(UMS_ROOT . '/assets/img/' . $f)) {
                 $logo = $f;
                 break;
             }
         }
         $inner = $logo !== ''
-            ? '<img src="' . asset('assets/img/' . $logo) . '" alt="" height="40" class="brand-logo"><span class="brand-name">' . e(self::name()) . '</span>'
+            ? '<img src="' . asset('assets/img/' . $logo) . '" alt="" width="51" height="44" class="brand-logo"><span class="brand-name">' . e(self::name()) . '</span>'
             : '<span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span><span class="brand-name">' . e(self::name()) . '</span>';
         return '<a class="pub-brand' . ($light ? ' light' : '') . '" href="' . e(url($href)) . '">' . $inner . '</a>';
     }
@@ -245,7 +247,8 @@ class View
     /** Letterhead and contact footer for printed invoices and receipts. */
     public static function printHead()
     {
-        return '<div class="print-head">' . self::name() . '</div>';
+        $logo = is_file(UMS_ROOT . '/assets/img/logo.png') ? '<img src="' . asset('assets/img/logo.png') . '" alt="" width="84" height="67" class="print-logo">' : '';
+        return '<div class="print-head">' . $logo . '<span>' . e(self::name()) . '</span></div>';
     }
 
     public static function printFoot()

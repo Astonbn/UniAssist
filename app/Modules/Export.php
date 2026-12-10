@@ -55,7 +55,7 @@ class Export
     {
         $fh = fopen('php://temp', 'w+');
         fwrite($fh, "\xEF\xBB\xBF");
-        fputcsv($fh, array(self::safeText(setting('institution_name', 'Mukani University') . ' - ' . $title)));
+        fputcsv($fh, array(self::safeText(setting('institution_name', 'Mukuni University') . ' - ' . $title)));
         fputcsv($fh, array('Generated: ' . date('Y-m-d H:i')));
         foreach (self::headerLines($title, $filters) as $l) {
             fputcsv($fh, array($l));
@@ -119,7 +119,7 @@ class Export
         }
         $rowsXml = '';
         $n = 1;
-        $rowsXml .= '<row r="' . $n . '">' . self::sCell('A' . $n, setting('institution_name', 'Mukani University') . ' - ' . $title, 1) . '</row>';
+        $rowsXml .= '<row r="' . $n . '">' . self::sCell('A' . $n, setting('institution_name', 'Mukuni University') . ' - ' . $title, 1) . '</row>';
         $n++;
         $rowsXml .= '<row r="' . $n . '">' . self::sCell('A' . $n, 'Generated: ' . date('Y-m-d H:i')) . '</row>';
         foreach (self::headerLines($title, $filters) as $l) {
@@ -241,7 +241,7 @@ class Export
         };
         $newPage();
         $cur .= '0.078 0.169 0.29 rg 0 ' . ($H - 30) . ' ' . $W . " 30 re f\n1 1 1 rg\n";
-        $cur .= $text($mx, $H - 20, mb_strtoupper(setting('institution_name', 'Mukani University')), 11, true);
+        $cur .= $text($mx, $H - 20, mb_strtoupper(setting('institution_name', 'Mukuni University')), 11, true);
         $cur .= '0 0 0 rg' . "\n";
         $y = $H - 56;
         $cur .= $text($mx, $y, $title, 14, true);
@@ -314,7 +314,7 @@ class Export
         $next = 5;
         foreach ($pages as $i => $content) {
             $content .= 'BT /F1 8 Tf ' . ($W - $mx - 60) . ' 20 Td (Page ' . ($i + 1) . ' of ' . $total . ') Tj ET' . "\n";
-            $content .= 'BT /F1 8 Tf ' . $mx . ' 20 Td (' . self::pdfStr(setting('institution_name', 'Mukani University')) . ' - confidential, for authorised use only) Tj ET' . "\n";
+            $content .= 'BT /F1 8 Tf ' . $mx . ' 20 Td (' . self::pdfStr(setting('institution_name', 'Mukuni University')) . ' - confidential, for authorised use only) Tj ET' . "\n";
             $cid = $next++;
             $pid = $next++;
             $objs[$cid] = '<< /Length ' . strlen($content) . " >>\nstream\n" . $content . 'endstream';
